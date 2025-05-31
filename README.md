@@ -1,8 +1,8 @@
 #### About Me
 
-- 🔭 I'm interested in the application of computational methods to investigate our digital lives, particularly the experiences of young people growing up online
+- 🔭 I'm interested in the application of computational methods to investigate how people interact with the digital world
 - 🥁 MSc Thesis: A Study on Performativity of Recommender Systems on YouTube
-- 🌱 I'm currently working on building Generative AI for a telecoms provider
+- 🌱 I'm currently working on: building a job-matching algorithm for a large organisation
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/sophiehiscock/)
 
 #### Professional Experience
